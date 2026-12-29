@@ -5,4 +5,5 @@ import { defineConfig } from 'astro/config';
 export default defineConfig({
   site: 'https://andrereus.github.io',
   base: '/andrereus-5',
+  trailingSlash: "never"
 })
